@@ -1,7 +1,12 @@
 # ⚠️ Note
 
 PR List
-#1
+TexBrother/TexBrother-Wonseok#1
+TexBrother/TexBrother-Wonseok#2
+TexBrother/TexBrother-Wonseok#3
+TexBrother/TexBrother-Wonseok#4
+TexBrother/TexBrother-Wonseok#5
+TexBrother/TexBrother-Wonseok#6
 
 ## `Node의 생명주기`
 
