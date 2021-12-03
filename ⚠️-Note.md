@@ -1,4 +1,4 @@
-# `Node의 생명주기`
+## `Node의 생명주기`
 
   1. init -> Background
   2. didLoad -> Main
@@ -7,14 +7,14 @@
 
   
 
-# `Node의 SubClassing`
+## `Node의 SubClassing`
 
   * ViewController에서 부모노드에 들어갈 자식 노드들을 같이 작성하게 된다면 비즈니스 로직이나 명세에 따라서 복잡도가 증가할수록 Massive 해질 수도 있다.
 
   * ASViewController는 제네릭형태로 ASDisplayNode의 모든 Subclass를 받아서 사용할 수 있기 때문에 ViewController에 들어갈 화면 구성요소들을 모듈화 시킨 뒤 ASViewController<T>에서 제네릭형태로 SubClassing 시킴으로써 **ViewController가 Massive**해지는 것을 피할 수 있다. 
 
     
-# `ASButtonNode에 addTarget하기`
+## `ASButtonNode에 addTarget하기`
 
   * addTarget메서드는 didLoad() 내부에 작성해주어야 한다.
 
@@ -31,7 +31,7 @@
     ```
 
 
-# `노드의 layoutSpec 작성 위치`
+## `노드의 layoutSpec 작성 위치`
 
   * init() 내부 layoutSpecBlock 활용
 
@@ -60,13 +60,13 @@
 
 
 
-# `Layout Element Properties`
+## `Layout Element Properties`
   * flextGrow, flexShirink가 일단 기초적으로 가장 먼저 중요한 것 같다.
   * [나머지](https://texture-kr.gitbook.io/wiki/layout-api/layout-element-properties)도 꼭 살펴보자
 
 
 
-# `Cell에 Data 매칭`
+## `Cell에 Data 매칭`
 
   * 기존 UITableView나 UICollectionView의 cellForRowAt 메서드 내부에서 직접 cell에 접근하여 데이터를 매칭하던 것과 다르게
 
@@ -107,7 +107,7 @@
 
     
 
-# `Cell 재사용`
+## `Cell 재사용`
 
   * Texture는 Cell을 재사용하지 않는다. 따라서 Texture가 Cell을 모두 준비하고 보여줄 수 있도록 `nodeForRowAt`보다 `nodeBlockForRowAt` 을 사용하는 것이 좋다. nodeBlock 은 모든 SubNode 의 생성자를 백그라운드에서 실행할 수 있게한다.
 
@@ -130,6 +130,6 @@
 
     
 
-# `Cell 크기`
+## `Cell 크기`
 
   * 노드는 `layoutSpecThatFits(:)` 메서드에서 반환된 layoutSpec 을 통해 크기를 정의하기 때문에 `ASTableNode` 가 `UITableView` 의 `tableView(:heightForRowAt:)` 와 같은 기능을 제공하지 않는다.
