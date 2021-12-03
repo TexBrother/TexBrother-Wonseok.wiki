@@ -1,3 +1,5 @@
+# ⚠️ Note
+
 ## `Node의 생명주기`
 
   1. init -> Background
