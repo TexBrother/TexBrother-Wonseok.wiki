@@ -1,12 +1,12 @@
 # ⚠️ Note
 
-PR List
-TexBrother/TexBrother-Wonseok#1
-TexBrother/TexBrother-Wonseok#2
-TexBrother/TexBrother-Wonseok#3
-TexBrother/TexBrother-Wonseok#4
-TexBrother/TexBrother-Wonseok#5
-TexBrother/TexBrother-Wonseok#6
+PR List  
+[Feat/Pay#1](https://github.com/TexBrother/TexBrother-Wonseok/pull/1)  
+[Feat/Pay#2](https://github.com/TexBrother/TexBrother-Wonseok/pull/2)
+[Feat/Pay#3](https://github.com/TexBrother/TexBrother-Wonseok/pull/3)
+[Feat/Pay#4](https://github.com/TexBrother/TexBrother-Wonseok/pull/4)
+[Feat/Gift#1](https://github.com/TexBrother/TexBrother-Wonseok/pull/5)
+[Feat/Other#1](https://github.com/TexBrother/TexBrother-Wonseok/pull/6)
 
 ## `Node의 생명주기`
 
