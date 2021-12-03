@@ -1,5 +1,8 @@
 # ⚠️ Note
 
+PR List
+#1
+
 ## `Node의 생명주기`
 
   1. init -> Background
